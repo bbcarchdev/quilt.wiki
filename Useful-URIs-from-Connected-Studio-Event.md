@@ -1,6 +1,8 @@
 Welcome to the quilt wiki!
 
-# Lookup resources in RES by their source URI using ?uri= parameter. For example to find out what RES knows about the dbpedia Concept "Napoleon" use::
+# Useful http requests for the RES event
+
+Lookup resources in RES by their source URI using ?uri= parameter. For example to find out what RES knows about the dbpedia Concept "Napoleon" use::
 
 http://beta.acropolis.org.uk/?uri=http://dbpedia.org/resource/Napoleon
 
