@@ -1,6 +1,6 @@
-From time to time, particularly during development, it can be useful to run multiple Quilt FastCGI instances that are started on demand (i.e., the web server launches the FastCGI processes as needed).
+From time to time, particularly during development, it can be useful to run multiple, distinct, Quilt FastCGI instances that are started on demand (i.e., the web server launches the FastCGI processes as needed).
 
-With `mod_fcgid`, this can be accomplished through the use of symbolic links and `FcgidCmdOptions`.
+With `mod_fcgid`, this can be accomplished through the use of symbolic links, `FcgidCmdOptions` and the `QUILT_CONFIG` environment variable (which specifies the path to a Quilt configuration file).
 
 Let's say that `quilt-fcgid` is installed to `/usr/local/sbin`, and you have two virtual hosts served from `/www/host1` and `/www/host2`, which you want to both be served by Quilt. Create symbolic links in each of these directories (using `sudo` where needed):
 
